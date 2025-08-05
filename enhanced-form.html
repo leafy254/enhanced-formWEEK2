@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enhanced HTML5 Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header, section, footer {
+      margin-bottom: 30px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #999;
+      padding: 10px;
+      text-align: left;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+    }
+    .readonly {
+      background-color: #eee;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to the Power Learn Project</h1>
+    <p>This page demonstrates the use of semantic HTML5 elements, tables, lists, media, and a form with built-in validation.</p>
+  </header>
+
+  <section>
+    <h2>Modules Covered</h2>
+    <ul>
+      <li>Web Develpment</li>
+      <li>Python Programming</li>
+      <li>Database</li>
+      <li>Startups</li>
+    </ul>
+
+    <h3>Top Tech Skills (Ordered List)</h3>
+    <ol>
+      <li>Fullstack Development</li>
+      <li>Cyber Security</li>
+      <li>Artificial Intelligence</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Daily Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Activity</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8:00 AM</td>
+          <td>Web Development</td>
+        </tr>
+        <tr>
+          <td>9:00 AM</td>
+          <td>Database</td>
+        </tr>
+        <tr>
+          <td>12:00 PM</td>
+          <td>Lunch Break</td>
+        </tr>
+        <tr>
+          <td>6:00 PM</td>
+          <td>Python Programming</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Sample Media</h2>
+    <img src="https://via.placeholder.com/400x200" alt="Sample Image" width="400" />
+    <p>Watch this short video:</p>
+    <video controls width="400">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section>
+    <h2>Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="fname">First Name *</label>
+        <input type="text" id="fname" name="fname" placeholder="John" required minlength="2" />
+
+        <label for="lname">Last Name *</label>
+        <input type="text" id="lname" name="lname" placeholder="Doe" required minlength="2" />
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+
+        <label for="dob">Date of Birth *</label>
+        <input type="date" id="dob" name="dob" required />
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0712345678" required />
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Details</legend>
+
+        <label for="username">Username *</label>
+        <input type="text" id="username" name="username" required minlength="4" />
+
+        <label for="password">Password *</label>
+        <input type="password" id="password" name="password" required minlength="6" />
+
+        <label for="confirm">Confirm Password *</label>
+        <input type="password" id="confirm" name="confirm" required minlength="6" />
+
+        <label for="country">Country *</label>
+        <select id="country" name="country" required>
+          <option value="">Select</option>
+          <option value="ke">Kenya</option>
+          <option value="us">Uganda</option>
+          <option value="uk">Nigeria</option>
+        </select>
+
+        <label for="refcode">Referral Code (optional)</label>
+        <input type="text" id="refcode" name="refcode" pattern="[A-Z0-9]{6}" placeholder="ABC123" />
+
+        <label for="plan">Subscription Plan</label>
+        <input type="text" id="plan" name="plan" value="Free Plan" readonly class="readonly" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Feedback</legend>
+
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Your feedback..."></textarea>
+
+        <label>
+          <input type="checkbox" name="terms" required />
+          I agree to the terms and conditions *
+        </label>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form Page. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
